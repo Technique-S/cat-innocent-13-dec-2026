@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Cat Is Innocent</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+  svg { display: block; width: 1024px; height: 1024px; }
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="A calm grey cat sits with its tail wrapped around its paws. Behind it a terracotta pot lies on its side, spilling soil, and a trail of pawprints leads across the floor away toward the bottom right.">
+  <!-- wall and floor -->
+  <rect x="0" y="0" width="1024" height="660" fill="#EFE2CF"/>
+  <rect x="760" y="0" width="264" height="660" fill="#E8D8C2" opacity="0.75"/>
+  <rect x="0" y="660" width="1024" height="364" fill="#D8B184"/>
+  <rect x="0" y="650" width="1024" height="18" fill="#C99E70"/>
+
+  <!-- rug -->
+  <ellipse cx="430" cy="828" rx="348" ry="138" fill="#B0523A"/>
+  <ellipse cx="430" cy="828" rx="288" ry="106" fill="#BE6149"/>
+
+  <!-- ground shadows -->
+  <ellipse cx="440" cy="886" rx="248" ry="42" fill="#000000" opacity="0.10"/>
+  <ellipse cx="796" cy="812" rx="152" ry="26" fill="#000000" opacity="0.10"/>
+
+  <!-- cat tail, wrapped across the front paws -->
+  <path d="M 566 806 C 662 846 676 906 592 918 C 518 929 456 904 424 858"
+        fill="none" stroke="#B9B2A7" stroke-width="36" stroke-linecap="round"/>
+  <circle cx="424" cy="858" r="18" fill="#8C867C"/>
+
+  <!-- cat body -->
+  <path d="M 340 600 C 300 672 296 792 342 846 C 402 886 500 886 560 846 C 604 792 600 672 560 600 C 520 556 380 556 340 600 Z" fill="#B9B2A7"/>
+  <ellipse cx="446" cy="772" rx="102" ry="116" fill="#CFC8BC"/>
+
+  <!-- front paws -->
+  <path d="M 378 792 Q 372 852 430 856 Q 488 852 482 792 Q 456 778 430 778 Q 404 778 378 792 Z" fill="#F2EDE3"/>
+  <path d="M 404 800 L 404 846 M 430 802 L 430 850 M 456 800 L 456 844" stroke="#D8D0C2" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- ears -->
+  <path d="M 318 302 L 344 172 L 448 254 Z" fill="#B9B2A7"/>
+  <path d="M 334 292 L 352 206 L 422 262 Z" fill="#D9A7A3"/>
+  <path d="M 546 254 L 646 172 L 676 302 Z" fill="#B9B2A7"/>
+  <path d="M 564 262 L 636 206 L 658 292 Z" fill="#D9A7A3"/>
+
+  <!-- head -->
+  <circle cx="430" cy="395" r="150" fill="#B9B2A7"/>
+
+  <!-- head stripes -->
+  <path d="M 382 288 L 402 256" stroke="#8C867C" stroke-width="11" stroke-linecap="round"/>
+  <path d="M 432 276 L 438 240" stroke="#8C867C" stroke-width="11" stroke-linecap="round"/>
+  <path d="M 482 288 L 502 256" stroke="#8C867C" stroke-width="11" stroke-linecap="round"/>
+
+  <!-- calm face -->
+  <path d="M 358 336 Q 390 322 422 336" fill="none" stroke="#8C867C" stroke-width="9" stroke-linecap="round"/>
+  <path d="M 458 336 Q 490 322 522 336" fill="none" stroke="#8C867C" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="390" cy="392" r="27" fill="#2B2724"/>
+  <circle cx="485" cy="392" r="27" fill="#2B2724"/>
+  <circle cx="382" cy="383" r="8" fill="#FFFFFF"/>
+  <circle cx="477" cy="383" r="8" fill="#FFFFFF"/>
+  <path d="M 421 428 L 449 428 L 435 445 Z" fill="#D98C8A"/>
+  <path d="M 435 445 Q 435 460 421 462 M 435 452 Q 435 466 449 464" fill="none" stroke="#6B6459" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- whiskers -->
+  <g stroke="#6B6459" stroke-width="5" stroke-linecap="round">
+    <path d="M 302 408 L 208 394"/>
+    <path d="M 300 424 L 204 424"/>
+    <path d="M 304 440 L 216 458"/>
+    <path d="M 560 408 L 656 394"/>
+    <path d="M 562 424 L 660 426"/>
+    <path d="M 558 440 L 646 460"/>
+  </g>
+  <circle cx="210" cy="393" r="6" fill="#8A5A3B"/>
+
+  <!-- tipped pot, spilling soil to the left -->
+  <g transform="translate(820,700) rotate(-22)">
+    <path d="M -96 0 L -78 -150 L 78 -150 L 96 0 Z" fill="#C4704F"/>
+    <ellipse cx="0" cy="-150" rx="86" ry="19" fill="#A95C3E"/>
+    <ellipse cx="0" cy="-147" rx="68" ry="12" fill="#6B4A33"/>
+  </g>
+  <ellipse cx="700" cy="776" rx="122" ry="36" fill="#7A553C"/>
+  <circle cx="636" cy="802" r="9" fill="#7A553C"/>
+  <circle cx="772" cy="818" r="7" fill="#7A553C"/>
+  <circle cx="832" cy="792" r="6" fill="#7A553C"/>
+
+  <!-- pawprint trail from the spilled soil to the bottom right -->
+  <g fill="#6E6459" opacity="0.92">
+    <g transform="translate(636,802) scale(0.60)">
+      <ellipse rx="18" ry="24"/>
+      <circle cx="-19" cy="-26" r="7"/><circle cx="0" cy="-34" r="7.5"/><circle cx="19" cy="-26" r="7"/>
+      <circle cx="-26" cy="-4" r="6.5"/><circle cx="26" cy="-4" r="6.5"/>
+    </g>
+    <g transform="translate(700,854) scale(0.76)">
+      <ellipse rx="18" ry="24"/>
+      <circle cx="-19" cy="-26" r="7"/><circle cx="0" cy="-34" r="7.5"/><circle cx="19" cy="-26" r="7"/>
+      <circle cx="-26" cy="-4" r="6.5"/><circle cx="26" cy="-4" r="6.5"/>
+    </g>
+    <g transform="translate(790,926) scale(0.96)">
+      <ellipse rx="18" ry="24"/>
+      <circle cx="-19" cy="-26" r="7"/><circle cx="0" cy="-34" r="7.5"/><circle cx="19" cy="-26" r="7"/>
+      <circle cx="-26" cy="-4" r="6.5"/><circle cx="26" cy="-4" r="6.5"/>
+    </g>
+    <g transform="translate(884,996) scale(1.14)">
+      <ellipse rx="18" ry="24"/>
+      <circle cx="-19" cy="-26" r="7"/><circle cx="0" cy="-34" r="7.5"/><circle cx="19" cy="-26" r="7"/>
+      <circle cx="-26" cy="-4" r="6.5"/><circle cx="26" cy="-4" r="6.5"/>
+    </g>
+    <g transform="translate(976,1044) scale(1.32)">
+      <ellipse rx="18" ry="24"/>
+      <circle cx="-19" cy="-26" r="7"/><circle cx="0" cy="-34" r="7.5"/><circle cx="19" cy="-26" r="7"/>
+      <circle cx="-26" cy="-4" r="6.5"/><circle cx="26" cy="-4" r="6.5"/>
+    </g>
+  </g>
+
+  <!-- fallen leaves by the pot -->
+  <ellipse cx="936" cy="756" rx="17" ry="7" fill="#8A9A5B" transform="rotate(-22 936 756)"/>
+  <ellipse cx="966" cy="788" rx="12" ry="5" fill="#9AA866" transform="rotate(32 966 788)"/>
+</svg>
+</body>
+</html>
